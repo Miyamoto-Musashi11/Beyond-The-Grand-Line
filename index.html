@@ -6,157 +6,289 @@
     <meta name="color-scheme" content="dark" />
     <meta
       name="description"
-      content="Dhyey Patel — software developer. A pixel-art adventure portfolio: explore the world, or read the work directly."
+      content="BEYOND THE GRAND LINE — Dhyey Patel's playable pixel-art pirate portfolio. Explore six islands or read every section directly."
     />
     <meta name="theme-color" content="#070a12" />
-    <title>Dhyey Patel — Pixel Portfolio</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BEYOND THE GRAND LINE — A Pirate's Journey to Greatness" />
+    <meta
+      property="og:description"
+      content="A playable pixel-art pirate adventure portfolio by Dhyey Patel. Six islands, four projects, one voyage."
+    />
+    <title>BEYOND THE GRAND LINE — Dhyey Patel</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to content</a>
+    <a class="skip-link" href="#static-portfolio">Skip to the portfolio</a>
 
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="Dhyey Patel, back to top">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <span class="brand-text">DP<span class="brand-cursor" aria-hidden="true">_</span></span>
-      </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <p class="eyebrow">PORTFOLIO <span aria-hidden="true">//</span> 2026</p>
-        <h1 id="hero-title">Dhyey Patel</h1>
-        <p class="lede">
-          I build interfaces, tools, and small worlds for the web. This one is playable.
-        </p>
-
-        <div class="hero-actions">
-          <button class="btn btn-primary" id="enter-game" type="button">
-            Enter the world
-            <span aria-hidden="true">→</span>
+    <div class="landing" id="top">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="BEYOND THE GRAND LINE, back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          <span class="brand-text">
+            <span class="brand-kicker">A PIXEL PIRATE ADVENTURE</span>
+            <span class="brand-name">BEYOND THE GRAND LINE</span>
+          </span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#archipelago">Archipelago</a>
+          <a href="#static-portfolio">Portfolio</a>
+          <button class="nav-play" type="button" data-enter-game>
+            Play the world <span aria-hidden="true">↗</span>
           </button>
-          <a class="btn btn-ghost" href="#work">View work</a>
-        </div>
+        </nav>
+      </header>
 
-        <p class="status" id="game-status" role="status" aria-live="polite">
-          Works with keyboard, touch, or mouse. The page is fully readable without the game.
+      <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-sky" aria-hidden="true">
+            <div class="hero-stars"></div>
+            <div class="hero-moon"></div>
+            <div class="hero-horizon"></div>
+            <div class="hero-waves"></div>
+            <div class="hero-ship">
+              <svg viewBox="0 0 140 100" shape-rendering="crispEdges" role="presentation">
+                <ellipse cx="70" cy="92" rx="56" ry="5" fill="#000" opacity=".28" />
+                <path d="M16 62h106l-12 18H30z" fill="#5b3a2a" />
+                <rect x="22" y="57" width="94" height="7" fill="#a87c48" />
+                <rect x="22" y="57" width="94" height="2" fill="#c9a66b" />
+                <g fill="#3a2a1c">
+                  <rect x="38" y="64" width="2" height="12" />
+                  <rect x="50" y="64" width="2" height="12" />
+                  <rect x="62" y="64" width="2" height="12" />
+                  <rect x="74" y="64" width="2" height="12" />
+                  <rect x="86" y="64" width="2" height="12" />
+                  <rect x="98" y="64" width="2" height="12" />
+                </g>
+                <path d="M122 62l12 5-8 12z" fill="#5b3a2a" />
+                <rect x="18" y="46" width="24" height="14" fill="#8a6238" />
+                <rect x="18" y="46" width="24" height="2" fill="#5b3a2a" />
+                <rect x="51" y="12" width="3" height="48" fill="#3a2a1c" />
+                <rect x="91" y="6" width="3" height="54" fill="#3a2a1c" />
+                <path d="M53 16v32c-13-2-21-13-23-28z" fill="#f4e7c5" />
+                <path d="M53 16v32l-4-1V18z" fill="#d8c8a8" />
+                <path d="M93 10v36c15-2 23-14 25-30z" fill="#f4e7c5" />
+                <path d="M93 10v36l-4-1V12z" fill="#d8c8a8" />
+                <path d="M94 6l17 4-17 4z" fill="#a82633" />
+                <rect x="96" y="8" width="3" height="3" fill="#f2c14e" />
+                <g fill="#141420">
+                  <rect x="34" y="70" width="5" height="3" />
+                  <rect x="58" y="70" width="5" height="3" />
+                  <rect x="82" y="70" width="5" height="3" />
+                </g>
+                <g fill="#2f86a8" opacity=".55">
+                  <rect x="0" y="84" width="46" height="2" />
+                  <rect x="60" y="87" width="58" height="2" />
+                  <rect x="20" y="91" width="34" height="2" />
+                  <rect x="92" y="92" width="30" height="2" />
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <div class="hero-inner">
+            <p class="eyebrow">
+              <span aria-hidden="true"></span>A PIXEL PIRATE ADVENTURE<span
+                aria-hidden="true"
+              ></span>
+            </p>
+            <h1 id="hero-title">
+              <span class="hero-title-line">BEYOND</span>
+              <span class="hero-title-line hero-title-gold">THE GRAND LINE</span>
+            </h1>
+            <p class="hero-tagline">A Pirate's Journey to Greatness</p>
+            <p class="hero-lede">
+              I'm <strong>Dhyey Patel</strong>, a B.Tech Artificial Intelligence &amp; Machine
+              Learning student. This is my portfolio as a playable world: six islands, four
+              projects, and a sea chart that skips the quest if you just want the facts.
+            </p>
+
+            <div class="hero-actions">
+              <button
+                class="btn btn-primary btn-large"
+                id="enter-game"
+                type="button"
+                data-enter-game
+              >
+                Enter the world <i data-lucide="anchor"></i>
+              </button>
+              <a class="btn btn-ghost btn-large" href="#static-portfolio">
+                Read the portfolio <i data-lucide="book-open"></i>
+              </a>
+            </div>
+
+            <ul class="hero-badges" aria-label="Highlights">
+              <li><i data-lucide="map"></i> 6 islands</li>
+              <li><i data-lucide="sparkles"></i> 3 hidden chests</li>
+              <li><i data-lucide="compass"></i> 4 projects</li>
+            </ul>
+
+            <p class="status" id="game-status" role="status" aria-live="polite">
+              Keyboard, touch or mouse. The portfolio below is fully readable without the game.
+            </p>
+          </div>
+
+          <a class="hero-scroll" href="#archipelago" aria-label="Scroll to the archipelago">
+            <span aria-hidden="true"></span> Scroll to explore
+          </a>
+        </section>
+
+        <section class="archipelago" id="archipelago" aria-labelledby="archipelago-title">
+          <header class="section-head">
+            <p class="eyebrow"><span aria-hidden="true"></span>THE ARCHIPELAGO</p>
+            <h2 id="archipelago-title">Six islands. One voyage.</h2>
+            <p class="section-lede">
+              Every island is a portfolio section. Open one directly, or set sail and find them
+              yourself. The journal is always one key away.
+            </p>
+          </header>
+
+          <ul class="island-grid">
+            <li>
+              <button
+                class="island-card"
+                type="button"
+                data-open-section="origin"
+                style="--accent: #e63946"
+              >
+                <span class="island-icon"><i data-lucide="compass"></i></span>
+                <span class="island-index">01</span>
+                <span class="island-name">ORIGIN ISLAND</span>
+                <span class="island-title">About Me</span>
+                <span class="island-copy"
+                  >Where the voyage begins. The short version, the focus, and how I work.</span
+                >
+                <span class="island-go">Explore <span aria-hidden="true">→</span></span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="island-card"
+                type="button"
+                data-open-section="skills"
+                style="--accent: #2b5fa8"
+              >
+                <span class="island-icon"><i data-lucide="cpu"></i></span>
+                <span class="island-index">02</span>
+                <span class="island-name">SKILL ISLAND</span>
+                <span class="island-title">Skills &amp; Technologies</span>
+                <span class="island-copy"
+                  >The tools of the trade: languages, AI/ML, web interfaces and the workshop.</span
+                >
+                <span class="island-go">Explore <span aria-hidden="true">→</span></span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="island-card"
+                type="button"
+                data-open-section="projects"
+                style="--accent: #7c5cbf"
+              >
+                <span class="island-icon"><i data-lucide="rocket"></i></span>
+                <span class="island-index">03</span>
+                <span class="island-name">PROJECT ISLAND</span>
+                <span class="island-title">Projects</span>
+                <span class="island-copy"
+                  >LazyLoop AI, ECHO, PHANTOM-TRACE and RoomHue Copilot — four ships in the
+                  fleet.</span
+                >
+                <span class="island-go">Explore <span aria-hidden="true">→</span></span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="island-card"
+                type="button"
+                data-open-section="treasure"
+                style="--accent: #c9a227"
+              >
+                <span class="island-icon"><i data-lucide="trophy"></i></span>
+                <span class="island-index">04</span>
+                <span class="island-name">TREASURE ISLAND</span>
+                <span class="island-title">Achievements</span>
+                <span class="island-copy"
+                  >Certifications, competitions and milestones — with honest placeholders where
+                  proof is pending.</span
+                >
+                <span class="island-go">Explore <span aria-hidden="true">→</span></span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="island-card"
+                type="button"
+                data-open-section="dream"
+                style="--accent: #e07a9a"
+              >
+                <span class="island-icon"><i data-lucide="sparkles"></i></span>
+                <span class="island-index">05</span>
+                <span class="island-name">DREAM ISLAND</span>
+                <span class="island-title">Goals &amp; Interests</span>
+                <span class="island-copy"
+                  >The horizon ahead: applied AI, interactive software and design engineering.</span
+                >
+                <span class="island-go">Explore <span aria-hidden="true">→</span></span>
+              </button>
+            </li>
+            <li>
+              <button
+                class="island-card"
+                type="button"
+                data-open-section="contact"
+                style="--accent: #2f8f8f"
+              >
+                <span class="island-icon"><i data-lucide="mail"></i></span>
+                <span class="island-index">06</span>
+                <span class="island-name">CONTACT PORT</span>
+                <span class="island-title">Contact</span>
+                <span class="island-copy"
+                  >The dock is open. Email, GitHub, LinkedIn and the resume — ready for real
+                  details.</span
+                >
+                <span class="island-go">Explore <span aria-hidden="true">→</span></span>
+              </button>
+            </li>
+          </ul>
+
+          <div class="archipelago-cta">
+            <button class="btn btn-primary" type="button" data-enter-game>
+              Set sail <i data-lucide="anchor"></i>
+            </button>
+            <a class="btn btn-ghost" href="#static-portfolio">Skip the game and read everything</a>
+          </div>
+        </section>
+
+        <section class="portfolio-wrap" id="portfolio" aria-labelledby="portfolio-title">
+          <header class="section-head">
+            <p class="eyebrow"><span aria-hidden="true"></span>THE LOGBOOK</p>
+            <h2 id="portfolio-title">The whole portfolio, no quest required.</h2>
+            <p class="section-lede">
+              Every panel in the game is rendered from the same content file. Read it here, or use
+              “Explore on the island” to open the same section in the world.
+            </p>
+          </header>
+
+          <div id="static-portfolio"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-brand">
+          <span class="brand-mark small" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          <span>BEYOND THE GRAND LINE</span>
+        </div>
+        <p class="footer-copy">
+          An original, fan-inspired pirate adventure. Not affiliated with, endorsed by, or connected
+          to One Piece or its rights holders. Built with Phaser 3, TypeScript and Vite.
         </p>
-
-        <div class="hero-art" aria-hidden="true">
-          <div class="pixel-sky"></div>
-          <div class="pixel-ground"></div>
-          <div class="pixel-avatar"></div>
-        </div>
-      </section>
-
-      <!-- SAMPLE CONTENT: replaced by typed content data in M7. -->
-      <section class="section" id="work" aria-labelledby="work-title">
-        <div class="section-head">
-          <h2 id="work-title">Selected work</h2>
-          <p class="section-note">Sample entries — real projects land in M7.</p>
-        </div>
-
-        <ul class="cards">
-          <li class="card">
-            <p class="card-index">01</p>
-            <h3>World Engine</h3>
-            <p class="card-body">
-              A tile-based scene runner with camera framing, collision, and data-driven
-              interactions.
-            </p>
-            <ul class="tags" aria-label="Technologies">
-              <li>TypeScript</li>
-              <li>Phaser</li>
-              <li>Vite</li>
-            </ul>
-          </li>
-          <li class="card">
-            <p class="card-index">02</p>
-            <h3>Quest Journal</h3>
-            <p class="card-body">
-              A small state machine that turns player actions into objectives, progress, and
-              rewards.
-            </p>
-            <ul class="tags" aria-label="Technologies">
-              <li>TypeScript</li>
-              <li>Vitest</li>
-            </ul>
-          </li>
-          <li class="card">
-            <p class="card-index">03</p>
-            <h3>Dialogue Graph</h3>
-            <p class="card-body">
-              Branching conversations defined as data, gated by flags, items, and completed quests.
-            </p>
-            <ul class="tags" aria-label="Technologies">
-              <li>TypeScript</li>
-              <li>JSON</li>
-            </ul>
-          </li>
-        </ul>
-      </section>
-
-      <section class="section" id="about" aria-labelledby="about-title">
-        <div class="section-head">
-          <h2 id="about-title">About</h2>
-        </div>
-        <div class="prose">
-          <p>
-            I like the seam between design and engineering: the place where a layout becomes a
-            system and a system becomes something people enjoy using. This site is an experiment in
-            making a portfolio that is worth exploring instead of merely scrolling.
-          </p>
-          <p>
-            Built with a strict split between game rules and the renderer, so the logic stays
-            testable and the presentation stays replaceable.
-          </p>
-        </div>
-
-        <dl class="facts">
-          <div class="fact">
-            <dt>Focus</dt>
-            <dd>Front-end architecture, interactive UI, tooling</dd>
-          </div>
-          <div class="fact">
-            <dt>Stack</dt>
-            <dd>TypeScript, Phaser 3, Vite, Vitest</dd>
-          </div>
-          <div class="fact">
-            <dt>Currently</dt>
-            <dd>Building this portfolio, milestone by milestone</dd>
-          </div>
-        </dl>
-      </section>
-
-      <section class="section" id="contact" aria-labelledby="contact-title">
-        <div class="section-head">
-          <h2 id="contact-title">Contact</h2>
-        </div>
-        <p class="prose">Placeholder links for now — real contact details are wired in at M7.</p>
-        <ul class="links">
-          <li><a href="mailto:hello@example.com">Email</a></li>
-          <li>
-            <a href="https://github.com/" rel="noreferrer noopener" target="_blank">GitHub</a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/" rel="noreferrer noopener" target="_blank"
-              >LinkedIn</a
-            >
-          </li>
-        </ul>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>
-        Built with Phaser 3, Vite, and TypeScript. <span aria-hidden="true">·</span> M0 foundation.
-      </p>
-    </footer>
+        <p class="footer-meta">© 2026 Dhyey Patel · <a href="#top">Back to top</a></p>
+      </footer>
+    </div>
 
     <div class="game-overlay" id="game-overlay" hidden>
       <div
@@ -165,19 +297,20 @@
         aria-modal="true"
         aria-label="Interactive portfolio world"
       >
-        <div class="game-toolbar">
-          <p class="game-title">Pixel Portfolio <span aria-hidden="true">/</span> M0</p>
-          <button class="btn btn-ghost btn-small" id="exit-game" type="button">
-            Exit world <span class="kbd" aria-hidden="true">Esc</span>
-          </button>
+        <div class="game-stage" id="game-stage" tabindex="-1"></div>
+        <div class="game-ui" id="game-ui"></div>
+        <div class="game-loading" id="game-loading" hidden>
+          <div class="loading-compass"><i data-lucide="compass"></i></div>
+          <p>Charting the seas…</p>
+          <span class="loading-bar"><span></span></span>
         </div>
-        <div class="game-stage" id="game-stage"></div>
       </div>
     </div>
 
     <noscript>
       <p class="noscript">
-        The interactive world needs JavaScript. Everything above is plain HTML and still works.
+        The interactive world needs JavaScript. The portfolio content is generated from a data file,
+        so please enable JavaScript to read it.
       </p>
     </noscript>
 
