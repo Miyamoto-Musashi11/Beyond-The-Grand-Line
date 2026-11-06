@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Dhyey Patel — software developer. A pixel-art adventure portfolio: explore the world, or read the work directly."
+    />
+    <meta name="theme-color" content="#070a12" />
+    <title>Dhyey Patel — Pixel Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Dhyey Patel, back to top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">DP<span class="brand-cursor" aria-hidden="true">_</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <p class="eyebrow">PORTFOLIO <span aria-hidden="true">//</span> 2026</p>
+        <h1 id="hero-title">Dhyey Patel</h1>
+        <p class="lede">
+          I build interfaces, tools, and small worlds for the web. This one is playable.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="enter-game" type="button">
+            Enter the world
+            <span aria-hidden="true">→</span>
+          </button>
+          <a class="btn btn-ghost" href="#work">View work</a>
+        </div>
+
+        <p class="status" id="game-status" role="status" aria-live="polite">
+          Works with keyboard, touch, or mouse. The page is fully readable without the game.
+        </p>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="pixel-sky"></div>
+          <div class="pixel-ground"></div>
+          <div class="pixel-avatar"></div>
+        </div>
+      </section>
+
+      <!-- SAMPLE CONTENT: replaced by typed content data in M7. -->
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-head">
+          <h2 id="work-title">Selected work</h2>
+          <p class="section-note">Sample entries — real projects land in M7.</p>
+        </div>
+
+        <ul class="cards">
+          <li class="card">
+            <p class="card-index">01</p>
+            <h3>World Engine</h3>
+            <p class="card-body">
+              A tile-based scene runner with camera framing, collision, and data-driven
+              interactions.
+            </p>
+            <ul class="tags" aria-label="Technologies">
+              <li>TypeScript</li>
+              <li>Phaser</li>
+              <li>Vite</li>
+            </ul>
+          </li>
+          <li class="card">
+            <p class="card-index">02</p>
+            <h3>Quest Journal</h3>
+            <p class="card-body">
+              A small state machine that turns player actions into objectives, progress, and
+              rewards.
+            </p>
+            <ul class="tags" aria-label="Technologies">
+              <li>TypeScript</li>
+              <li>Vitest</li>
+            </ul>
+          </li>
+          <li class="card">
+            <p class="card-index">03</p>
+            <h3>Dialogue Graph</h3>
+            <p class="card-body">
+              Branching conversations defined as data, gated by flags, items, and completed quests.
+            </p>
+            <ul class="tags" aria-label="Technologies">
+              <li>TypeScript</li>
+              <li>JSON</li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="section-head">
+          <h2 id="about-title">About</h2>
+        </div>
+        <div class="prose">
+          <p>
+            I like the seam between design and engineering: the place where a layout becomes a
+            system and a system becomes something people enjoy using. This site is an experiment in
+            making a portfolio that is worth exploring instead of merely scrolling.
+          </p>
+          <p>
+            Built with a strict split between game rules and the renderer, so the logic stays
+            testable and the presentation stays replaceable.
+          </p>
+        </div>
+
+        <dl class="facts">
+          <div class="fact">
+            <dt>Focus</dt>
+            <dd>Front-end architecture, interactive UI, tooling</dd>
+          </div>
+          <div class="fact">
+            <dt>Stack</dt>
+            <dd>TypeScript, Phaser 3, Vite, Vitest</dd>
+          </div>
+          <div class="fact">
+            <dt>Currently</dt>
+            <dd>Building this portfolio, milestone by milestone</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="section-head">
+          <h2 id="contact-title">Contact</h2>
+        </div>
+        <p class="prose">Placeholder links for now — real contact details are wired in at M7.</p>
+        <ul class="links">
+          <li><a href="mailto:hello@example.com">Email</a></li>
+          <li>
+            <a href="https://github.com/" rel="noreferrer noopener" target="_blank">GitHub</a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/" rel="noreferrer noopener" target="_blank"
+              >LinkedIn</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Built with Phaser 3, Vite, and TypeScript. <span aria-hidden="true">·</span> M0 foundation.
+      </p>
+    </footer>
+
+    <div class="game-overlay" id="game-overlay" hidden>
+      <div
+        class="game-shell"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Interactive portfolio world"
+      >
+        <div class="game-toolbar">
+          <p class="game-title">Pixel Portfolio <span aria-hidden="true">/</span> M0</p>
+          <button class="btn btn-ghost btn-small" id="exit-game" type="button">
+            Exit world <span class="kbd" aria-hidden="true">Esc</span>
+          </button>
+        </div>
+        <div class="game-stage" id="game-stage"></div>
+      </div>
+    </div>
+
+    <noscript>
+      <p class="noscript">
+        The interactive world needs JavaScript. Everything above is plain HTML and still works.
+      </p>
+    </noscript>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
