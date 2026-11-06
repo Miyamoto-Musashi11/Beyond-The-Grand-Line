@@ -27,8 +27,13 @@ Dreams and Contact.
   devices.
 - **A static portfolio** rendered from the same content file, so a recruiter can read everything
   without starting the game. Every section has an “Explore on the island” button.
-- **Honest placeholders**: unverified achievements, contact details and project links are marked
-  `PLACEHOLDER` rather than invented.
+- **Verified education** on Origin Island: Parul University, B.Tech AIML, 2025–2029, Second Year.
+- **A nine-certificate gallery** on Achievements Island using the original certificate images, with
+  a shared lightbox that opens any certificate at full size.
+- **Four original SVG project illustrations** (LazyLoop AI, ECHO, PHANTOM-TRACE, RoomHue Copilot)
+  drawn in the site's navy/gold/parchment palette. Project cards have artwork instead of links.
+- **Real contact links** for email, GitHub, LinkedIn, DEV and Credly, with icons and new-tab
+  handling for external sites.
 
 ---
 
@@ -61,7 +66,7 @@ Other commands:
 ```bash
 npm run typecheck  # tsc --noEmit
 npm run lint       # eslint .
-npm test           # Vitest, 39 tests
+npm test           # Vitest, 42 tests
 npm run build      # typecheck + production build into dist/
 npm run preview    # serve the production build
 npm run format     # Prettier
@@ -108,9 +113,13 @@ src/
   ui/
     gameUi.ts          start screen, HUD, dialogue, journal, map, touch controls
     panels.ts          section/map HTML renderers
+    lightbox.ts        shared certificate lightbox for the game and static page
     staticPortfolio.ts readable portfolio generated from the same content
     styles/main.css    landing page + in-game visual system
   main.ts              static page first, then the gate
+public/
+  assets/certificates/ nine original certificate images
+  assets/projects/     four original project SVG illustrations
 tests/                 viewport, world generation, content, sprites, travel channel
 ```
 
@@ -124,20 +133,20 @@ link updates both.
 Everything recruiter-facing lives in **`src/content/profile.ts`**:
 
 - `profile` — name, role, tagline, disclaimer.
+- `education` — Parul University, B.Tech AIML, 2025–2029, Second Year.
+- `certificates` — the nine verified certificates, each with title, issuer, date and the original
+  image path under `public/assets/certificates/`.
 - `sections` — the six sections (`origin`, `skills`, `projects`, `treasure`, `dream`,
   `contact`), each with its island name, guide, intro and typed content blocks.
 - `projects` — **LazyLoop AI**, **ECHO Smart Attendance Planner**, **PHANTOM-TRACE** and
-  **RoomHue Copilot**.
+  **RoomHue Copilot**, each with its local `art` SVG and `artAlt` text.
 
-Project descriptions are intentionally marked as drafts. Replace them with real case-study copy.
-Links, achievements and contact details are `null` / `PLACEHOLDER` on purpose:
+The `origin` section renders the `education` block; `treasure` renders the `certificates` block.
+To replace a certificate, drop a new image into `public/assets/certificates/` and update its entry
+in `certificates`. Project artwork lives in `public/assets/projects/` and is referenced by `art`.
 
-- Add a real URL to a project's `links` array to turn its placeholder into a link.
-- Replace the education, certification, hackathon and academic entries under `treasure`.
-- Replace the email, GitHub, LinkedIn and résumé entries under `contact`.
-
-Do not add invented statistics, awards, employers or URLs. The placeholder badges are there to
-make missing proof obvious.
+Do not add invented statistics, awards, employers or URLs. Certificate entries intentionally carry
+no verification URLs because none were supplied.
 
 Dialogue and chest flavour text live in **`src/content/dialogue.ts`**. World layout (island
 positions, radii, which islands have chests) lives in **`src/game/world/islands.ts`**.
@@ -146,8 +155,10 @@ positions, radii, which islands have chests) lives in **`src/game/world/islands.
 
 ## Assets and attribution
 
-- All pixel art, the landing-page ship SVG, the moon, waves and UI ornamentation are original
-  and generated in this repository.
+- All pixel art, the landing-page ship SVG, the moon, waves, UI ornamentation and the four project
+  illustrations are original and generated in this repository.
+- The nine certificate images in `public/assets/certificates/` are the owner's own certificates,
+  supplied directly. They are not stock or recreated artwork.
 - The project is a **fan-inspired original pirate adventure**. It is not affiliated with,
   endorsed by, or connected to _One Piece_ or its rights holders. This disclaimer appears on the
   landing page, in the start screen and in the footer.
@@ -163,8 +174,8 @@ Run on the current workspace:
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
 | `npm run typecheck` | Pass                                                                                                                                      |
 | `npm run lint`      | Pass                                                                                                                                      |
-| `npm test`          | **39 tests / 5 files passing**                                                                                                            |
-| `npm run build`     | Pass — `dist/index.html` 13.21 kB, CSS 37.34 kB (8.28 kB gzip), entry 37.95 kB (13.21 kB gzip), Phaser chunk 1,224.37 kB (328.36 kB gzip) |
+| `npm test`          | **42 tests / 5 files passing**                                                                                                            |
+| `npm run build`     | Pass — `dist/index.html` 14.07 kB, CSS 40.74 kB (8.86 kB gzip), entry 44.32 kB (15.03 kB gzip), Phaser chunk 1,224.39 kB (328.36 kB gzip) |
 
 Browser checks performed against `http://localhost:5173/`:
 
@@ -172,13 +183,21 @@ Browser checks performed against `http://localhost:5173/`:
 - “Enter the world” opens the loading screen, then the start screen.
 - “Set Sail” reveals the world, HUD, guide, hut, chest and camera follow.
 - NPC dialogue advances and opens the matching portfolio panel.
-- All six panels render; placeholders are visible where expected.
+- All six panels render, including the education card and the nine-certificate gallery.
+- Every certificate image loads at its natural resolution; clicking one opens the shared lightbox,
+  which shows the correct title, issuer and date, focuses the close button, and closes on Escape or
+  backdrop click while restoring focus.
+- The same gallery and lightbox work inside the in-game Achievements panel.
+- All four project SVG illustrations load and project cards contain no repository/demo links.
+- Contact links use the exact supplied URLs, `mailto:` for email, and `target="_blank"` with
+  `rel="noreferrer noopener"` for external sites.
 - The sea chart travels to all six islands and updates the HUD location.
 - All three charted chests open and update `n / 3`.
 - The Secret Cove is reachable, announces itself, and opens its own chest.
 - `Esc` closes dialogue, then a panel, then the world.
 - Direct entry from an island card opens the world on that island with the right panel.
-- The 800 px-wide layout switches to the compact panel navigation.
+- The 800 px-wide layout switches to the compact panel navigation; the certificate grid and
+  project cards collapse to one column and do not overflow horizontally.
 
 ---
 
@@ -204,8 +223,9 @@ The site is a single-page app with no client-side router, so no SPA rewrite rule
 
 ## Known limitations
 
-- Project copy is a first draft; real links, achievements and contact details still need to be
-  filled in.
+- Project descriptions remain a first draft; they were preserved as supplied and no statistics or
+  features were invented.
+- Certificates have no verification URLs because none were supplied.
 - Touch controls are implemented and the layout is responsive, but they were exercised with
   synthetic pointer events rather than on a physical phone.
 - The game uses a single deterministic overworld; there is no sailing mechanic or save system.
@@ -223,4 +243,5 @@ The site is a single-page app with no client-side router, so no SPA rewrite rule
 | **M2** | Dialogue, journal, sea chart, direct travel                         | ✅ done           |
 | **M3** | Portfolio content, project cards, honest placeholders               | ✅ done           |
 | **M4** | Touch controls, responsive layout, secret cove, polish              | ✅ done           |
-| **M5** | AWS Amplify deployment                                              | ⏳ needs AWS auth |
+| **M5** | Education, certificate gallery, contact links, project artwork      | ✅ done           |
+| **M6** | AWS Amplify deployment                                              | ⏳ needs AWS auth |

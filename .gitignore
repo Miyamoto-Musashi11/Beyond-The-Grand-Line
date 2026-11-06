@@ -27,3 +27,6 @@ npm-debug.log*
 # vite
 .vite/
 *.local
+
+# source asset archive (extracted into public/assets/certificates/)
+beyond-grand-line-certificate-assets.zip

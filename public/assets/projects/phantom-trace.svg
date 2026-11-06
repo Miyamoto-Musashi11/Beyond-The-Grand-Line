@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="phantom-title">
+  <title id="phantom-title">PHANTOM-TRACE — a terminal window, a fingerprint trace and a neon evidence trail</title>
+  <defs>
+    <linearGradient id="pt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050a0d"/>
+      <stop offset="0.55" stop-color="#08161a"/>
+      <stop offset="1" stop-color="#03070a"/>
+    </linearGradient>
+    <linearGradient id="pt-term" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c2126"/>
+      <stop offset="1" stop-color="#071418"/>
+    </linearGradient>
+    <radialGradient id="pt-halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7cffb2" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#7cffb2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="pt-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#7cffb2" fill-opacity="0.06"/>
+    </pattern>
+    <filter id="pt-glow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#pt-bg)"/>
+  <rect width="800" height="500" fill="url(#pt-scan)"/>
+  <circle cx="540" cy="250" r="220" fill="url(#pt-halo)"/>
+
+  <!-- terminal window -->
+  <g transform="translate(44 58)">
+    <rect width="330" height="236" rx="8" fill="url(#pt-term)" stroke="#1d4a45" stroke-width="2"/>
+    <rect width="330" height="30" rx="8" fill="#0e2a2c"/>
+    <rect y="22" width="330" height="8" fill="#0e2a2c"/>
+    <circle cx="20" cy="15" r="5" fill="#e63946"/>
+    <circle cx="38" cy="15" r="5" fill="#f2c14e"/>
+    <circle cx="56" cy="15" r="5" fill="#7cffb2"/>
+    <rect x="242" y="10" width="70" height="10" rx="5" fill="#153c38"/>
+
+    <g font-family="monospace" font-size="11">
+      <g fill="#7cffb2">
+        <rect x="18" y="48" width="30" height="6" rx="2" opacity="0.9"/>
+        <rect x="54" y="48" width="118" height="6" rx="2" opacity="0.55"/>
+      </g>
+      <g fill="#5fe3d0">
+        <rect x="18" y="66" width="14" height="6" rx="2" opacity="0.8"/>
+        <rect x="38" y="66" width="86" height="6" rx="2" opacity="0.45"/>
+        <rect x="130" y="66" width="42" height="6" rx="2" opacity="0.7"/>
+      </g>
+      <g fill="#e8d6ab">
+        <rect x="18" y="84" width="44" height="6" rx="2" opacity="0.7"/>
+        <rect x="68" y="84" width="120" height="6" rx="2" opacity="0.35"/>
+      </g>
+      <g fill="#5fe3d0">
+        <rect x="18" y="102" width="20" height="6" rx="2" opacity="0.85"/>
+        <rect x="44" y="102" width="66" height="6" rx="2" opacity="0.4"/>
+        <rect x="116" y="102" width="96" height="6" rx="2" opacity="0.6"/>
+      </g>
+      <g fill="#e63946">
+        <rect x="18" y="120" width="12" height="6" rx="2" opacity="0.9"/>
+        <rect x="36" y="120" width="140" height="6" rx="2" opacity="0.45"/>
+      </g>
+      <g fill="#7cffb2">
+        <rect x="18" y="138" width="58" height="6" rx="2" opacity="0.7"/>
+        <rect x="82" y="138" width="34" height="6" rx="2" opacity="0.4"/>
+      </g>
+    </g>
+
+    <!-- redacted blocks -->
+    <g transform="translate(18 168)">
+      <rect width="118" height="14" rx="3" fill="#16332f"/>
+      <rect x="126" width="80" height="14" rx="3" fill="#16332f"/>
+      <rect x="214" width="94" height="14" rx="3" fill="#16332f"/>
+      <rect x="0" y="22" width="74" height="14" rx="3" fill="#16332f"/>
+      <rect x="82" y="22" width="140" height="14" rx="3" fill="#16332f"/>
+    </g>
+    <rect x="18" y="212" width="8" height="12" fill="#7cffb2" filter="url(#pt-glow)"/>
+  </g>
+
+  <!-- fingerprint trace -->
+  <g transform="translate(566 214)" fill="none" stroke="#7cffb2" filter="url(#pt-glow)">
+    <circle r="118" stroke-width="2" stroke-opacity="0.2"/>
+    <g stroke-linecap="round" stroke-width="3" stroke-opacity="0.85">
+      <path d="M-6-92a92 92 0 0 1 74 148" stroke-dasharray="120 24"/>
+      <path d="M18-72a72 72 0 0 1 36 118" stroke-dasharray="96 18" stroke-opacity="0.7"/>
+      <path d="M-42-66a74 74 0 0 1 104-6" stroke-dasharray="70 22" stroke-opacity="0.55"/>
+      <path d="M-62-28a78 78 0 0 1 96-52" stroke-dasharray="52 20" stroke-opacity="0.4"/>
+      <path d="M-70 16a70 70 0 0 0 44 64" stroke-dasharray="60 18" stroke-opacity="0.5"/>
+      <path d="M-30 74a58 58 0 0 0 62-10" stroke-dasharray="44 16" stroke-opacity="0.45"/>
+      <path d="M-46 34a46 46 0 0 1 74-32" stroke-dasharray="40 14" stroke-opacity="0.35"/>
+      <path d="M-22 44a28 28 0 0 1 40-18" stroke-dasharray="28 10" stroke-opacity="0.3"/>
+    </g>
+  </g>
+
+  <!-- reticle -->
+  <g transform="translate(566 214)" stroke="#e8d6ab" stroke-opacity="0.85" fill="none">
+    <circle r="34" stroke-width="1.5" stroke-dasharray="8 6"/>
+    <path d="M-52 0h22M30 0h22M0-52v22M0 30v22" stroke-width="2"/>
+    <circle r="4" fill="#e8d6ab"/>
+  </g>
+
+  <!-- evidence trail -->
+  <g>
+    <path d="M392 330C448 372 512 384 560 404" fill="none" stroke="#5fe3d0" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="4 8"/>
+    <g fill="#0c2126" stroke="#5fe3d0">
+      <circle cx="392" cy="330" r="12"/>
+      <circle cx="560" cy="404" r="12"/>
+    </g>
+    <g fill="#0c2126" stroke="#f2c14e">
+      <circle cx="476" cy="368" r="15"/>
+    </g>
+    <circle cx="476" cy="368" r="6" fill="#f2c14e" filter="url(#pt-glow)"/>
+    <g fill="#0c2126" stroke="#7cffb2">
+      <circle cx="652" cy="392" r="10"/>
+      <circle cx="706" cy="342" r="8"/>
+    </g>
+    <path d="M560 404L652 392L706 342" fill="none" stroke="#7cffb2" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+
+  <!-- data fragments -->
+  <g fill="#7cffb2" opacity="0.7">
+    <rect x="120" y="380" width="44" height="4" rx="2"/>
+    <rect x="120" y="392" width="76" height="4" rx="2" opacity="0.6"/>
+    <rect x="120" y="404" width="58" height="4" rx="2" opacity="0.4"/>
+    <rect x="232" y="392" width="34" height="4" rx="2" opacity="0.5"/>
+    <rect x="232" y="404" width="52" height="4" rx="2" opacity="0.35"/>
+  </g>
+  <g fill="none" stroke="#e63946" stroke-opacity="0.7">
+    <path d="M300 388l16 16M316 388l-16 16" stroke-width="2"/>
+  </g>
+
+  <rect x="10" y="10" width="780" height="480" rx="6" fill="none" stroke="#f2c14e" stroke-opacity="0.55" stroke-width="2"/>
+  <g fill="#f2c14e" opacity="0.85">
+    <rect x="10" y="10" width="26" height="4"/><rect x="10" y="10" width="4" height="26"/>
+    <rect x="764" y="10" width="26" height="4"/><rect x="786" y="10" width="4" height="26"/>
+    <rect x="10" y="486" width="26" height="4"/><rect x="10" y="464" width="4" height="26"/>
+    <rect x="764" y="486" width="26" height="4"/><rect x="786" y="464" width="4" height="26"/>
+  </g>
+</svg>
