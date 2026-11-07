@@ -1,6 +1,11 @@
 # BEYOND THE GRAND LINE
 
 A playable pixel-art pirate adventure that doubles as **Dhyey Patel's portfolio**.
+## 🌐 Live Demo
+
+🚀 **[Play Beyond the Grand Line](https://miyamoto-musashi11.github.io/beyond-the-grand-line/)**
+
+Explore my interactive pixel-art pirate adventure portfolio directly in your browser!
 The site is fully readable as a normal page; the game is an optional, lazily loaded layer on top
 of it. Six islands each hold one portfolio section: About Me, Skills, Projects, Achievements,
 Dreams and Contact.
