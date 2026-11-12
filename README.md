@@ -205,6 +205,8 @@ Browser checks performed against `http://localhost:5173/`:
   project cards collapse to one column and do not overflow horizontally.
 - The production build uses relative `./assets/...` URLs, so it loads correctly from the
   `/beyond-the-grand-line/` GitHub Pages project path.
+- The live GitHub Pages build serves the entry JS/CSS, favicon, all nine certificate images and all
+  four project SVGs with HTTP 200 responses.
 
 ---
 
