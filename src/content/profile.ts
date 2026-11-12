@@ -107,7 +107,7 @@ export const certificates: Certificate[] = [
     title: 'Hacktoberfest 2026 Completionist',
     issuer: 'Hacktoberfest',
     date: 'October 31, 2026',
-    image: '/assets/certificates/hacktoberfest-2026-completionist.jpg',
+    image: 'assets/certificates/hacktoberfest-2026-completionist.jpg',
     alt: 'Hacktoberfest 2026 Completionist certificate',
   },
   {
@@ -115,7 +115,7 @@ export const certificates: Certificate[] = [
     title: 'Gemini Certified Educator',
     issuer: 'Google for Education',
     date: 'Issued 01/11/2025 · valid through 31/10/2028',
-    image: '/assets/certificates/gemini-certified-educator.jpg',
+    image: 'assets/certificates/gemini-certified-educator.jpg',
     alt: 'Gemini Certified Educator certificate from Google for Education',
   },
   {
@@ -123,7 +123,7 @@ export const certificates: Certificate[] = [
     title: 'Gemini Certified Student (University)',
     issuer: 'Google for Education',
     date: 'Issued 15/12/2025 · valid through 15/12/2028',
-    image: '/assets/certificates/gemini-certified-student.jpg',
+    image: 'assets/certificates/gemini-certified-student.jpg',
     alt: 'Gemini Certified Student (University) certificate from Google for Education',
   },
   {
@@ -131,7 +131,7 @@ export const certificates: Certificate[] = [
     title: 'IT Specialist: HTML and CSS',
     issuer: 'Certiport / Pearson',
     date: 'December 19, 2025',
-    image: '/assets/certificates/certiport-html-css.jpg',
+    image: 'assets/certificates/certiport-html-css.jpg',
     alt: 'IT Specialist HTML and CSS certificate from Certiport',
   },
   {
@@ -139,7 +139,7 @@ export const certificates: Certificate[] = [
     title: 'IT Specialist: JavaScript',
     issuer: 'Certiport / Pearson',
     date: 'August 8, 2026',
-    image: '/assets/certificates/certiport-javascript.jpg',
+    image: 'assets/certificates/certiport-javascript.jpg',
     alt: 'IT Specialist JavaScript certificate from Certiport',
   },
   {
@@ -148,7 +148,7 @@ export const certificates: Certificate[] = [
     issuer: 'Naukri Campus',
     date: 'October 19, 2026',
     detail: '98.29 percentile',
-    image: '/assets/certificates/naukri-young-turks-2026-merit.jpg',
+    image: 'assets/certificates/naukri-young-turks-2026-merit.jpg',
     alt: 'Naukri Campus Young Turks 2026 Certificate of Merit',
   },
   {
@@ -156,7 +156,7 @@ export const certificates: Certificate[] = [
     title: 'AI for Beginners',
     issuer: 'HP LIFE',
     date: '02/06/2026',
-    image: '/assets/certificates/hp-life-ai-for-beginners.png',
+    image: 'assets/certificates/hp-life-ai-for-beginners.png',
     alt: 'HP LIFE AI for Beginners certificate',
   },
   {
@@ -164,7 +164,7 @@ export const certificates: Certificate[] = [
     title: 'Red Hat System Administration II (RH134 - RHA), Version 10',
     issuer: 'Red Hat',
     date: 'September 23, 2026',
-    image: '/assets/certificates/red-hat-system-administration-ii.png',
+    image: 'assets/certificates/red-hat-system-administration-ii.png',
     alt: 'Red Hat System Administration II RH134 certificate',
   },
   {
@@ -172,7 +172,7 @@ export const certificates: Certificate[] = [
     title: 'Red Hat System Administration I (RH124 - RHA), Version 10',
     issuer: 'Red Hat',
     date: 'September 23, 2026',
-    image: '/assets/certificates/red-hat-system-administration-i.png',
+    image: 'assets/certificates/red-hat-system-administration-i.png',
     alt: 'Red Hat System Administration I RH124 certificate',
   },
 ];
@@ -288,7 +288,7 @@ export const sections: Section[] = [
               'Explores LLM-assisted summaries and question generation',
             ],
             stack: ['TypeScript', 'Python', 'LLM APIs'],
-            art: '/assets/projects/lazyloop-ai.svg',
+            art: 'assets/projects/lazyloop-ai.svg',
             artAlt: 'Glowing AI task nodes orbiting a planning core',
           },
           {
@@ -303,7 +303,7 @@ export const sections: Section[] = [
               'Built around a simple, readable dashboard',
             ],
             stack: ['Python', 'React', 'SQLite'],
-            art: '/assets/projects/echo-smart-attendance.svg',
+            art: 'assets/projects/echo-smart-attendance.svg',
             artAlt: 'Classroom silhouettes beside an attendance analytics dashboard',
           },
           {
@@ -318,7 +318,7 @@ export const sections: Section[] = [
               'Experiments with clear, defensible visualisations',
             ],
             stack: ['Python', 'Data visualisation'],
-            art: '/assets/projects/phantom-trace.svg',
+            art: 'assets/projects/phantom-trace.svg',
             artAlt: 'Terminal window, neon fingerprint trace and evidence trail',
           },
           {
@@ -333,7 +333,7 @@ export const sections: Section[] = [
               'Designed for quick, one-tap adjustments',
             ],
             stack: ['TypeScript', 'React', 'Smart-home APIs'],
-            art: '/assets/projects/roomhue-copilot.svg',
+            art: 'assets/projects/roomhue-copilot.svg',
             artAlt: 'Warm living room with a colour palette and design assistant panel',
           },
         ],

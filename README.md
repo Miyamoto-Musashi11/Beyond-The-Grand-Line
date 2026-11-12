@@ -1,17 +1,17 @@
 # BEYOND THE GRAND LINE
 
 A playable pixel-art pirate adventure that doubles as **Dhyey Patel's portfolio**.
+
 ## 🌐 Live Demo
 
 🚀 **[Play Beyond the Grand Line](https://miyamoto-musashi11.github.io/beyond-the-grand-line/)**
 
-Explore my interactive pixel-art pirate adventure portfolio directly in your browser!
-The site is fully readable as a normal page; the game is an optional, lazily loaded layer on top
-of it. Six islands each hold one portfolio section: About Me, Skills, Projects, Achievements,
-Dreams and Contact.
+Explore the interactive pixel-art pirate adventure portfolio directly in your browser. The site is
+fully readable as a normal page; the game is an optional, lazily loaded layer on top of it. Six
+islands each hold one portfolio section: About Me, Skills, Projects, Achievements, Dreams and
+Contact.
 
-> **Status: playable locally and production-build verified.** The AWS Amplify deployment is
-> prepared but **not deployed** — it needs the repository owner to authenticate with AWS.
+> **Status: playable locally and deployed to GitHub Pages.**
 
 ---
 
@@ -52,7 +52,7 @@ Dreams and Contact.
 | UI icons             | Lucide                               |
 | Unit tests           | Vitest 5                             |
 | Lint / format        | ESLint 10 (flat config) + Prettier 3 |
-| Hosting              | AWS Amplify Hosting (`amplify.yml`)  |
+| Hosting              | GitHub Pages (GitHub Actions)        |
 
 Phaser is imported dynamically. The landing page and static portfolio load first; the engine
 chunk is only requested after **Enter the world**.
@@ -180,7 +180,7 @@ Run on the current workspace:
 | `npm run typecheck` | Pass                                                                                                                                      |
 | `npm run lint`      | Pass                                                                                                                                      |
 | `npm test`          | **42 tests / 5 files passing**                                                                                                            |
-| `npm run build`     | Pass — `dist/index.html` 14.07 kB, CSS 40.74 kB (8.86 kB gzip), entry 44.32 kB (15.03 kB gzip), Phaser chunk 1,224.39 kB (328.36 kB gzip) |
+| `npm run build`     | Pass - `dist/index.html` 14.07 kB, CSS 40.74 kB (8.86 kB gzip), entry 44.34 kB (15.04 kB gzip), Phaser chunk 1,224.39 kB (328.36 kB gzip) |
 
 Browser checks performed against `http://localhost:5173/`:
 
@@ -203,26 +203,29 @@ Browser checks performed against `http://localhost:5173/`:
 - Direct entry from an island card opens the world on that island with the right panel.
 - The 800 px-wide layout switches to the compact panel navigation; the certificate grid and
   project cards collapse to one column and do not overflow horizontally.
+- The production build uses relative `./assets/...` URLs, so it loads correctly from the
+  `/beyond-the-grand-line/` GitHub Pages project path.
 
 ---
 
-## Deployment (AWS Amplify Hosting)
+## Deployment (GitHub Pages)
 
-`amplify.yml` is committed and uses Node 22, `npm ci` and `npm run build`, publishing `dist/`.
+The live site is deployed by **`.github/workflows/deploy.yml`** on every push to `main`:
 
-1. Push the repository to GitHub (or connect Amplify to it).
-2. AWS Console → **Amplify** → **New app → Host web app**.
-3. Select the repository and branch.
-4. Accept the build settings detected from `amplify.yml`.
-5. Deploy.
+1. `npm ci`
+2. `npm run build`
+3. Upload `dist/` as the Pages artifact
+4. Deploy with `actions/deploy-pages`
 
-**AWS authentication is required and has not been performed.** Nothing in this workspace holds
-AWS credentials, and no Amplify app or live URL has been created. To finish deployment, the
-repository owner must either connect the repo in the Amplify Console or provide an authenticated
-AWS CLI profile and app ID. Do not claim a deployment until that step succeeds.
+`vite.config.ts` uses a relative base (`./`) for production builds and the asset paths in
+`src/content/profile.ts` are relative (`assets/...`), so the same build works at a domain root or
+under the `/beyond-the-grand-line/` project path.
 
-The site is a single-page app with no client-side router, so no SPA rewrite rule is required.
-`dist/` and `node_modules/` are git-ignored; Amplify builds from source.
+The workflow deploys to the repository's existing GitHub Pages site, which is configured to build
+with GitHub Actions. Every push to `main` rebuilds and redeploys.
+
+`amplify.yml` is kept as an optional alternative host, but the live site does not use AWS Amplify.
+`dist/` and `node_modules/` are git-ignored; CI builds from source.
 
 ---
 
@@ -241,12 +244,12 @@ The site is a single-page app with no client-side router, so no SPA rewrite rule
 
 ## Milestones
 
-| #      | Milestone                                                           | Status            |
-| ------ | ------------------------------------------------------------------- | ----------------- |
-| **M0** | Foundation: toolchain, fixed-resolution canvas, static entry, tests | ✅ done           |
-| **M1** | Playable world: six islands, tile collision, camera, interactions   | ✅ done           |
-| **M2** | Dialogue, journal, sea chart, direct travel                         | ✅ done           |
-| **M3** | Portfolio content, project cards, honest placeholders               | ✅ done           |
-| **M4** | Touch controls, responsive layout, secret cove, polish              | ✅ done           |
-| **M5** | Education, certificate gallery, contact links, project artwork      | ✅ done           |
-| **M6** | AWS Amplify deployment                                              | ⏳ needs AWS auth |
+| #      | Milestone                                                           | Status  |
+| ------ | ------------------------------------------------------------------- | ------- |
+| **M0** | Foundation: toolchain, fixed-resolution canvas, static entry, tests | ✅ done |
+| **M1** | Playable world: six islands, tile collision, camera, interactions   | ✅ done |
+| **M2** | Dialogue, journal, sea chart, direct travel                         | ✅ done |
+| **M3** | Portfolio content, project cards, honest placeholders               | ✅ done |
+| **M4** | Touch controls, responsive layout, secret cove, polish              | ✅ done |
+| **M5** | Education, certificate gallery, contact links, project artwork      | ✅ done |
+| **M6** | GitHub Pages deployment                                             | ✅ done |

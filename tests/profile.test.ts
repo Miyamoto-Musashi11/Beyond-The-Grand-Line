@@ -61,7 +61,7 @@ describe('portfolio content', () => {
     const art = projects.items.map((project) => project.art);
     expect(new Set(art).size).toBe(projects.items.length);
     for (const project of projects.items) {
-      expect(project.art).toMatch(/^\/assets\/projects\/.+\.svg$/);
+      expect(project.art).toMatch(/^assets\/projects\/.+\.svg$/);
       expect(project.artAlt.length).toBeGreaterThan(10);
       expect(existsSync(join(root, 'public', project.art))).toBe(true);
     }
@@ -94,7 +94,7 @@ describe('portfolio content', () => {
       expect(certificate.title.length).toBeGreaterThan(0);
       expect(certificate.issuer.length).toBeGreaterThan(0);
       expect(certificate.date.length).toBeGreaterThan(0);
-      expect(certificate.image).toMatch(/^\/assets\/certificates\/.+\.(jpg|png)$/);
+      expect(certificate.image).toMatch(/^assets\/certificates\/.+\.(jpg|png)$/);
       expect(existsSync(join(root, 'public', certificate.image))).toBe(true);
       expect(ids.has(certificate.id)).toBe(false);
       ids.add(certificate.id);

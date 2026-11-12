@@ -1,6 +1,10 @@
 import { defineConfig } from 'vitest/config';
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  // GitHub Pages serves this project from /beyond-the-grand-line/. Relative
+  // URLs keep the production build working at a domain root or any subpath,
+  // while the dev server keeps serving from /.
+  base: command === 'build' ? './' : '/',
   build: {
     target: 'es2022',
     sourcemap: true,
@@ -20,4 +24,4 @@ export default defineConfig({
       include: ['src/app/**', 'src/domain/**'],
     },
   },
-});
+}));
