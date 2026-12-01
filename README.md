@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://miyamoto-musashi11.github.io/beyond-the-grand-line/">
+  <a href="https://miyamoto-musashi11.github.io/Beyond-The-Grand-Line/">
     🚀 PLAY LIVE DEMO
   </a>
 </p>
